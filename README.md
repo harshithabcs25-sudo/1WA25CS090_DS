@@ -1,7 +1,7 @@
 ## Student Details
 
-- **Name:** Harshith R
-- **USN:** 1WA25CS091
+- **Name:** Harshitha B
+- **USN:** 1WA25CS092
 - **Branch:** CSE
 - **Semester:** 3rd Semester
 - **College:** BMS College of Engineering
